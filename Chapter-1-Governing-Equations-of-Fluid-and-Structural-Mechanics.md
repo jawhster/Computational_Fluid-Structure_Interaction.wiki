@@ -26,4 +26,6 @@
 * Navier-Stokes equations can further be simplified by using the incompressibility constraint in the viscous part of the stress tensor
   * ∇ ⋅ σ(u,p) = -∇p + μΔu which leads to
   * ρ ( ∂u/∂t + u ⋅ ∇u  - f ) + ∇p - μΔu = 0
-* denote differentiation by a comma, u<sub>i,j</sub> = ∂u<sub>i</sub>/∂x<sub>j</sub> = u<sub>i,x<sub>j</sub></sub>
+* denote differentiation by a comma, 
+  * u<sub>i,j</sub> = ∂u<sub>i</sub>/∂x<sub>j</sub> = u<sub>i,x<sub>j</sub></sub>
+  * u<sub>i,jj</sub> = u<sub>i,11</sub> + u<sub>i,22</sub> + u<sub>i,33</sub> = ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>1</sub><sup>2</sup> + ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>2</sub><sup>2</sup> + ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>3</sub><sup>2</sup>
