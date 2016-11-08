@@ -39,5 +39,11 @@
   * 1st index (e.g. i): indicates direction in which the stress is acting
   * 2nd index (e.g. j): indicates stress is acting on a plane normal to the x<sub>j</sub> axis
   * Cauchy stress is symmetric, which implies σ<sub>ij</sub> = σ<sub>ji</sub>
-* gradient of a vector field = ∇a = ∂a/∂x = ∂a<sub>i</sub>/∂x<sub>j</sub> e<sub>i</sub> ⊗ e<sub>j</sub>
-* divergence of a tensor is represented as ∇ ⋅ A = ∂A<sub>ij</sub>/∂x<sub>j</sub> e<sub>i</sub>
+* gradient of a vector field = ∇a = ∂a/∂x = (∂a<sub>i</sub>/∂x<sub>j</sub>) e<sub>i</sub> ⊗ e<sub>j</sub>
+* divergence of a tensor is represented as ∇ ⋅ A = (∂A<sub>ij</sub>/∂x<sub>j</sub>) e<sub>i</sub>
+  * in special case, A = a ⊗ b
+  * ∇ ⋅ (a ⊗ b) = ( ∂(a<sub>i</sub>b<sub>j</sub>)/∂x<sub>j</sub> ) e<sub>i</sub>
+  * advective term b ⋅ ∇a = b<sub>j</sub> (∂a<sub>i</sub>/∂x<sub>j</sub>) e<sub>i</sub>
+
+###boundary conditions
+* 
