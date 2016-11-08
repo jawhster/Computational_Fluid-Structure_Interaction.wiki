@@ -21,3 +21,21 @@
     2. quasi-direct
     3. direct coupling
       * in all three cases, **iterations are performed within a time step** to simultaneously converge the solutions of all the equations involved
+* in this book, fluid mechanics modeling is restricted to incompressible flows (i.e. material density is constant throughout the liquid)
+* IGA = Isogeometric Analysis
+  * based on non-Uniform Rational B-Splines (NURBS)
+* ALE = Arbitrary Lagrangian-Eulerian
+* Thomas J.R. Hughes recently has applied his expertise to develop customized models of blood flow for patients using their individual imaging records such as CT scans and MRIs
+* in this book, the FEM and Isogeometric Analysis (IGA) are employed for the discretization of the fluid and structural mechanics equations
+  * IGA is a newly developed computational method
+1. Chapter 1: boundary value problems are stated
+2. Chapter 2: basics of the finite element method (FEM)
+3. Chapter 3: basic concepts of IGA are presented
+  * focused on IGA based on non-Uniform Rational B-Splines (NURBS)
+  * the standard mesh update strategy, which is based on the equations of linear elastostatics driven by the time-dependent displacement of the fluid mechanics domain boundary
+4. Chapter 4:
+5. Chapter 5: requirement of matching interface discretization is removed...
+6. Chapter 6: include FSI coupling techniques, matrix free computation techniques, segregated linear equation solvers, and preconditioning strategies
+  * chapter concludes with an FSI contact algorithm
+7. Chapter 7: cases in real world applications
+8. Chapter 8: applications by the authors
