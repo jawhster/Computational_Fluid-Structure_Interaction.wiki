@@ -46,4 +46,13 @@
   * advective term b ⋅ ∇a = b<sub>j</sub> (∂a<sub>i</sub>/∂x<sub>j</sub>) e<sub>i</sub>
 
 ###boundary conditions
-* 
+* on the spatial boundary, either have kinematic or traction boundary conditions
+* @dfn kinematic boundary condition (aka essential or Dirichlet): u<sub>i</sub> = g<sub>i</sub> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub>
+* @dfn traction boundary condition (aka natural or Neumann): σ<sub>ij</sub>n<sub>j</sub> = h<sub>i</sub> on (Γ<sub>t</sub>)<sub>h<sub>i</sub></sub>
+  * where n unit outward normal vector
+  * g<sub>i</sub> and h<sub>i</sub> are unit given functions
+* incompressibility constraint: ∫<sub>Γ<sub>t</sub></sub> g ⋅ n dΓ = * ∫<sub>Γ<sub>t</sub></sub> g<sub>i</sub>n<sub>i</sub> dΓ = 0
+  * this is often the source of difficulty for FSI coupling in the case of flows in enclosed domains
+
+###1.1.2 Model Differential Equations
+* 2 important special cases of Navier-Stokes equations are the Stokes and Euler equations of incompressible flows
