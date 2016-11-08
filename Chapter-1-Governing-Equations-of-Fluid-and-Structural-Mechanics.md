@@ -1,4 +1,4 @@
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ
 
 ##1.1 Governing Equations of Fluid Mechanics
 ###1.1.1 Strong Form Navier-Stokes Equation of Incompressible Flows
@@ -29,3 +29,15 @@
 * denote differentiation by a comma, 
   * u<sub>i,j</sub> = ∂u<sub>i</sub>/∂x<sub>j</sub> = u<sub>i,x<sub>j</sub></sub>
   * u<sub>i,jj</sub> = u<sub>i,11</sub> + u<sub>i,22</sub> + u<sub>i,33</sub> = ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>1</sub><sup>2</sup> + ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>2</sub><sup>2</sup> + ∂<sup>2</sup>u<sub>i</sub>/∂x<sub>3</sub><sup>2</sup>
+* therefore, Navier-Stokes
+  * ρ ( u<sub>i,t</sub> + u<sub>j</sub>u<sub>i,j</sub> - f<sub>i</sub> ) - σ<sub>ij,j</sub> = 0
+  * u<sub>i,i</sub> = 0
+    * where σ<sub>ij,j</sub> = -pδ<sub>ij</sub> + 2με<sub>ij</sub>
+    * where ε<sub>ij</sub> = 1/2 (u<sub>i,j</sub> + u<sub>j,i</sub>)
+    * where δ<sub>ij</sub> is the Kronecker delta (i.e. δ<sub>ij</sub>=1 if i=j and δ<sub>ij</sub> = 0 if i != j)
+* σ<sub>ij</sub>
+  * 1st index (e.g. i): indicates direction in which the stress is acting
+  * 2nd index (e.g. j): indicates stress is acting on a plane normal to the x<sub>j</sub> axis
+  * Cauchy stress is symmetric, which implies σ<sub>ij</sub> = σ<sub>ji</sub>
+* gradient of a vector field = ∇a = ∂a/∂x = ∂a<sub>i</sub>/∂x<sub>j</sub> e<sub>i</sub> ⊗ e<sub>j</sub>
+* divergence of a tensor is represented as ∇ ⋅ A = ∂A<sub>ij</sub>/∂x<sub>j</sub> e<sub>i</sub>
