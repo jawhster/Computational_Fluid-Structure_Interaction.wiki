@@ -56,3 +56,46 @@
 
 ###1.1.2 Model Differential Equations
 * 2 important special cases of Navier-Stokes equations are the Stokes and Euler equations of incompressible flows
+
+###Stokes
+* **Stokes** equations neglecting convective terms
+  * ρ ( ∂u/∂t - f) - ∇ ⋅ σ = 0
+  * ∇ ⋅ u = 0
+  * used for describing very slow, "creeping" flows
+  * linear w/r/t velocity and pressure while Navier-Stokes equations are not
+
+###Euler
+* @dfn viscosity = sticky/thick
+* @dfn inviscid = having no or negligible viscosity
+* **Euler** equation corresponds to inviscid flows described by
+  * ρ ( ∂u/∂t + u ⋅ ∇u - f) - ∇p = 0
+  * ∇ ⋅ u = 0
+  * retain the quadratic nonlinearity of the convective term
+* advection-diffusion equation = ∂φ/∂t + u ⋅ ∇φ - vΔφ - f = 0 where v = μ/ρ is the kinematic viscosity
+  * this equation is often employed as a starting point for the development of numerical formulations in fluid mechanics
+
+###1.1.3 Nondimensional Equations and Numbers
+* u = u*U where u* is the nondimensional flow velocity
+* ∇ = ∇*1/L where ∇* is the nondimensional gradient operator
+* Δ = ∇ ⋅ ∇ = (1/L<sup>2</sup>) (∇*) ⋅ (∇*) = (1/L<sup>2</sup>)Δ* where Δ* is the nondimensional Laplace operator
+* assuming zero forcing for advection-diffusion equation
+  * U/L (u* ⋅ ∇*)φ - v/L<sup>2</sup>(Δ*)φ = 0
+  * (u* ⋅ ∇*)φ - 1/Pe (Δ*)φ = 0 where Pe = UL/V is the Peclet number
+
+> for large Pe, advection dominates; for small Pe, diffusion dominates
+
+* same analysis for Navier-Stokes equations, we obtain analog of Pe, which is Reynolds number Re = UL/v = ρUL/μ
+  * limit Re -> 0 yields the Stokes flow
+
+###1.1.4 Some Specific Boundary Conditions
+###Solid surface
+* convenient to split velocity vector into its normal and tangential components
+  * u<sub>n</sub> = u ⋅ n, u<sub>t<sub>1</sub></sub> = u ⋅ t<sub>1</sub>, u<sub>t<sub>2</sub></sub> = u ⋅ t<sub>2</sub>
+* independent of whether the flow is viscous or inviscid, the no-penetration boundary condition becomes u<sub>n</sub> = g<sub>n</sub> where g<sub>n</sub> = normal velocity of the solid surface
+* in case of viscous flows, u<sub>t<sub>1</sub></sub> = g<sub>t<sub>1</sub></sub> and u<sub>t<sub>2</sub></sub> = g<sub>t<sub>2</sub></sub> where g<sub>t</sub>'s are the tangential of the solid surface
+  * this results in the so-called no-slip boundary condition
+
+###Free surface
+###External boundaries
+* computing the flow over an object placed in a free stream
+* at the later boundaries **zero normal velocity** and **zero tangential traction** are prescribed u ⋅ n = 0, t<sub>1</sub> ⋅ σn = 0, t<sub>2</sub> ⋅ σn = 0
