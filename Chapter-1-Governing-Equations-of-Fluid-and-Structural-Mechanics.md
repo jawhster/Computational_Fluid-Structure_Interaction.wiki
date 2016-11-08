@@ -10,6 +10,8 @@
     * ρ = density (later we will see p = pressure)
     * u = velocity
     * f = external force (per unit mass)
+    * ∇ = the gradient w/r/t the spatial coordinates x
+    * ∂/∂t = the time derivative that is taken holding x fixed
     * σ = stress tensor = σ(u,ρ) = -pI + 2με(u)
       * p = pressure
       * I = identity tensor
@@ -18,5 +20,6 @@
   * ∇ ⋅ u = 0 (local balance of mass)
     * u<sub>n</sub> = u ⋅ n
     * τ = σn - (σn ⋅ n)n
-  * ∇ = the gradient w/r/t the spatial coordinates x
-  * ∂/∂t = the time derivative that is taken holding x fixed
+* momentum equation (convective form) can also be written as
+  * ρ ( ∂u/∂t + ∇ ⋅ (u ⊗ u) - f ) - ∇ ⋅ σ = 0
+  * given conservation of mass ∇ ⋅ u = 0, then can write ρ ( ∂u/∂t + u ⋅ ∇u  - f ) - ∇ ⋅ σ = 0
