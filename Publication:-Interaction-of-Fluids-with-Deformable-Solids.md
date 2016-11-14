@@ -46,4 +46,15 @@
     * n = solid outward normal
     * -n = fluid outward normal
 
-###4 Computational Model
+##4 Computational Model
+1. solid object is represented by a mesh and
+2. the displacements, velocities, and forces are carried by the nodes of the mesh
+* for fluid in this paper, we focus on Lagrangian methods
+  1. fluid is represented by a set of particles
+  2. positions, velocities, and internal forces are carried by the particles
+* interaction between particles and triangulated surfaces
+* figure 3d: convolution yields bulge-free smooth isosurfaces
+
+###4.1 Interaction of Particles with Triangles
+* distance of a point p from a triangle t as d(p,t) = min<sub>xεt</sub> |p-x|
+* TBC
