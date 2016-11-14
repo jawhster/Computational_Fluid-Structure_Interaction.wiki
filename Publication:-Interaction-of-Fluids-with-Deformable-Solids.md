@@ -95,5 +95,4 @@
 * designed to be zero for r = r<sub>0</sub> which is the **preferred distance** of fluid particles from the interface
 * for r = 0, the traction is finite (τ<sup>ra</sup>(0) = k)
 * for r = h, the traction and 1st derivative vanish (important for robust real-time simulation)
-
 * TBC
