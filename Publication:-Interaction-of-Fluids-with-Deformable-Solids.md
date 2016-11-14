@@ -1,3 +1,5 @@
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ
+
 [http://matthias-mueller-fischer.ch/publications/casa2004.pdf](http://matthias-mueller-fischer.ch/publications/casa2004.pdf)
 
 * in this paper, model the exchange of momentum between Lagrangian particle-based fluid models and solids represented by polygonal meshes
@@ -8,4 +10,17 @@
 * Desbrun and Cani [9] were among the first to use SPH [10] to derive interaction forces for particle systems
 * in [13], Muller et. al derived inter particle forces from SPH and the Navier Stokes equation to simulate water with free surfaces at interactive rates
 * key contribution of this paper is to place these ghost (or special boundary) particles onto boundary triangles of deformable objects and to derive their locations and weights according to **Gauss integration** [17], which allows us to model fluid-solid interactions stably at interactive rates
-* quantities such as density
+* quantities such as density ρ, viscosity μ, deformation u, or velocity v are all mathematically expressed by continuous functions over space and time
+* solid
+  * ρ(∂<sup>2</sup>/∂t<sup>2</sup>)u = ∇ ⋅ σ<sub>s</sub>(u) + f
+    * Newton's equation of motion, namely that the change of momentum on the left hand side is equal to the internal elastic forces due to the stresses σ<sub>s</sub> plus externally applied body forces f
+    * stresses σ<sub>s</sub> are functions of the displacements u
+* incompressible Newtonian fluids
+  * ρ(∂v/∂t + v ⋅ ∇v) = ∇ ⋅ σ<sub>f</sub>(v) + f
+    * where σ<sub>f</sub> = 2με(v) - pI is viscosity stress and pressure stress
+      * where μ = viscosity
+      * where ε = strain rate tensor
+      * where p = scalar pressure
+    * we use particle based methods so this term v ⋅ ∇v can be omitted
+  * ∇ ⋅ v = 0
+    * velocity field is divergence free
