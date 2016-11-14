@@ -65,3 +65,26 @@
 
 ###4.2 Convolution Surfaces
 * bulge-free surface around a skeleton S, is to define a scalar function F<sub>s</sub> as the convolution F<sub>s</sub>(p) = ∫<sub>x∈s</sub> W(p-x) dx
+  * in this case, all triangles contribute as a whole to the sum and generate bulges
+
+###4.3 Gaussian Boundary Particles
+* to solve the convolution integral, we use Gauss quadrature rules
+* for the interaction potential of a particle p due to triangle t by the convolution
+  * f<sup>ra</sup>(p,t) = ∫<sub>x∈t</sub> τ<sup>ra</sup>(|p-x|) dx
+* for the interaction potential of a particle p with a single triangle t, we get
+  * U(p,t) = ∫<sub>x∈t</sub> U(p-x) dx
+  * U(p,t) ~ A Σ<sub>i</sub> w<sub>i</sub>U(p-x<sub>i</sub>)
+    * where A is the surface area of t
+    * x<sub>i</sub> the sampling points
+    * w<sub>i</sub> weights according to a chosen quadrature rule
+* use 7 point rule which has convergence order O(L<sup>6</sup>) with respect to triangle size L
+  * these sampling points can be interpreted as boundary particles
+  * placed and weighted according to the chosen Gauss quadrature rule
+* we propose a Lennard-Jones-like force that models both repulsion and adhesion to the contact surface
+* we define the force acting on particle p due to triangle t by the convolution
+  * f<sup>ra</sup>(p,t) = ∫<sub>x∈t</sub> τ<sup>ra</sup>(|p-x|) dx
+* force acting on particle p due to triangle t by the convolution
+  * f<sup>ra</sup>(p,t) = ∫<sub>x∈t</sub> τ<sup>ra</sup>(|p-x|) dx
+    * where τ<sup>ra</sup> is **dependent** on the **distance** of the surface element from the particle p and has unit force per area in order to yield a force when integrated over the triangle
+* to model repulsion and adhesion
+  * τ<sup>ra</sup>(r) = if r<h, k * ((h-4)<sup>4</sup> - (h-r<sub>0</sub>)<sup>2</sup>(h-r)<sup>2</sup>)/(h<sup>2</sup>r<sub>0</sub>(2h-r<sub>0</sub>)); otherwise, = 0
