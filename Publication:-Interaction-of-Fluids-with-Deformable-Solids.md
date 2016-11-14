@@ -30,4 +30,20 @@
 
 ###3.2 No-Penetration Condition
 * if solid is impermeable, no fluid element is allowed to cross the boundary
-* TBC
+* (∂u/∂t - v) ⋅ n = 0 at the boundary Γ
+  * components of velocity of fluid and velocity of solid that are perpendicular to Γ are equal
+
+###3.3 No-Slip Condition
+* (∂u/∂t - v) x n = 0 at the boundary Γ
+  * velocity components tangential have to be equal
+* if both independent boundary conditions hold, we have ∂u/∂t = v; i.e. both materials have the same velocity at the boundary
+
+###3.4 Actio = Reactio
+* Newton's 3rd Law demands the **continuity of stresses σ<sub>s</sub> and σ<sub>f</sub>** throughout the boundary
+  * i.e. traction forces of the solid g<sub>s</sub>
+  * i.e. traction forces of the fluid g<sub>f</sub>
+  * g<sub>s</sub> = σ<sub>s</sub>n = σ<sub>f</sub>(-n) = -g<sub>f</sub>
+    * n = solid outward normal
+    * -n = fluid outward normal
+
+###4 Computational Model
