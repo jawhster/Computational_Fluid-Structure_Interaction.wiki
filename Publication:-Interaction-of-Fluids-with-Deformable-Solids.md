@@ -24,3 +24,10 @@
     * we use particle based methods so this term v ⋅ ∇v can be omitted
   * ∇ ⋅ v = 0
     * velocity field is divergence free
+
+###3.1 Boundary Conditions
+* Γ = geometrical domain of the interface Γ defined as surface between the volumetric solid continuum and the volumetric fluid continuum
+
+###3.2 No-Penetration Condition
+* if solid is impermeable, no fluid element is allowed to cross the boundary
+* TBC
