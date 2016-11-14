@@ -88,3 +88,12 @@
     * where τ<sup>ra</sup> is **dependent** on the **distance** of the surface element from the particle p and has unit force per area in order to yield a force when integrated over the triangle
 * to model repulsion and adhesion
   * τ<sup>ra</sup>(r) = if r < h, k * ((h-4)<sup>4</sup> - (h-r<sub>0</sub>)<sup>2</sup>(h-r)<sup>2</sup>)/(h<sup>2</sup>r<sub>0</sub>(2h-r<sub>0</sub>)); otherwise, = 0
+  * where h = interaction range
+  * where k = stiffness
+  * order 4 repulsion term
+  * order 2 attraction term
+* designed to be zero for r = r<sub>0</sub> which is the **preferred distance** of fluid particles from the interface
+* for r = 0, the traction is finite (τ<sup>ra</sup>(0) = k)
+* for r = h, the traction and 1st derivative vanish (important for robust real-time simulation)
+
+* TBC
