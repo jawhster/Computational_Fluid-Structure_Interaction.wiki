@@ -87,4 +87,4 @@
   * f<sup>ra</sup>(p,t) = ∫<sub>x∈t</sub> τ<sup>ra</sup>(|p-x|) dx
     * where τ<sup>ra</sup> is **dependent** on the **distance** of the surface element from the particle p and has unit force per area in order to yield a force when integrated over the triangle
 * to model repulsion and adhesion
-  * τ<sup>ra</sup>(r) = if r<h, k * ((h-4)<sup>4</sup> - (h-r<sub>0</sub>)<sup>2</sup>(h-r)<sup>2</sup>)/(h<sup>2</sup>r<sub>0</sub>(2h-r<sub>0</sub>)); otherwise, = 0
+  * τ<sup>ra</sup>(r) = if r < h, k * ((h-4)<sup>4</sup> - (h-r<sub>0</sub>)<sup>2</sup>(h-r)<sup>2</sup>)/(h<sup>2</sup>r<sub>0</sub>(2h-r<sub>0</sub>)); otherwise, = 0
