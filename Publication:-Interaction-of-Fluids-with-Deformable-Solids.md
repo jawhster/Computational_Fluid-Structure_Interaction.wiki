@@ -1,4 +1,4 @@
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, Φ
 
 [http://matthias-mueller-fischer.ch/publications/casa2004.pdf](http://matthias-mueller-fischer.ch/publications/casa2004.pdf)
 
@@ -56,5 +56,12 @@
 * figure 3d: convolution yields bulge-free smooth isosurfaces
 
 ###4.1 Interaction of Particles with Triangles
-* distance of a point p from a triangle t as d(p,t) = min<sub>xεt</sub> |p-x|
-* TBC
+* distance of a point p from a triangle t as d(p,t) = min<sub>x∈t</sub> |p-x|
+* distance of a point from a triangulated surface T as d(p,T) = min<sub>t∈T</sub> d(p,t)
+* discontinuous first derivatives of the distance field lead to discontinuous derivatives in forces since the **forces depend** on the distance field
+* define potential Φ of a point p with respect to a triangulated surface T which is not a Eucledian distance anymore
+  * Φ(p,T) = Σ<sub>t∈T</sub> d(p,t)W(d(p,t),h) which is C<sup>0</sup> and C<sup>1</sup> continuous everywhere
+  * still issues with this because generates distorting
+
+###4.2 Convolution Surfaces
+* bulge-free surface around a skeleton S, is to define a scalar function F<sub>s</sub> as the convolution F<sub>s</sub>(p) = ∫<sub>x∈s</sub> W(p-x) dx
