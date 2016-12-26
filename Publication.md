@@ -71,8 +71,14 @@
 * (Eq. 2.163) ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρ(d<sup>2</sup>y<sup>h</sup>/dt<sup>2</sup>)dΩ + ∫<sub>Ω</sub> ε(w<sup>h</sup>) ⋅ Dε(y<sup>h</sup>)dΩ - ∫<sub>Γ<sub>h</sub></sub> w<sup>h</sup> ⋅ h<sup>h</sup> dΓ - ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρf<sup>h</sup>dΩ = 0
 
 > matrix form of the Galerkin formulation given by Eq. 2.163 becomes MY'' + KY = F
-    * where M = [M<sub>AB</sub><sup>ij</sup>] where M<sub>AB</sub><sup>ij</sup> = ∫<sub>Ω</sub> N<sub>A</sub>ρN<sub>B</sub>dΩδ<sub>ij</sub>
-      * notice the density term in mass matrix M
+* where M = [M<sub>AB</sub><sup>ij</sup>] where M<sub>AB</sub><sup>ij</sup> = ∫<sub>Ω</sub> N<sub>A</sub>ρN<sub>B</sub>dΩδ<sub>ij</sub>
+  * notice the density term in mass matrix M
 
 * one often needs to consider the structural damping effects
-  * therefore, 
+  * therefore, ρd<sup>2</sup>y/dt<sup>2</sup> = ρd<sup>2</sup>y/dt<sup>2</sup> + aρdy/dt
+  * MY'' + CY' + KY = F
+    * where C is the damping matrix given by C = aM + bK where a and b are the damping parameters
+* the linear-elastostatic formulation, which is often of interest in practice, may be obtained by neglecting all the time derivative terms in the developments presented in this section
+* where K = [K<sub>AB</sub><sup>ij</sup>] where K<sub>AB</sub><sup>ij</sup> = ∫<sub>Ω</sub> B<sub>A</sub><sup>T</sup>DB<sub>B</sub>dΩe<sub>j</sub>
+  * notice no density term in stiffness matrix K
+  * damping also affected with mass matrix because C = aM + bK
