@@ -49,4 +49,16 @@
 * currently, FEM is accepted to be the most general approximation method for a large class of problems that are governed by partial differential equations posed in complex-geometry configurations
 * Ω<sup>e</sup> domain element and Γ<sub>b</sub> boundary
 * my method is applied to spatial domain elements (Ω<sup>e</sup>'s) associated with the boundary (Γ<sub>b</sub>), not just the boundary but the domain, which I believe is correct because Lagrangian conservation of mass m = ∫<sub>Ωt</sub> ρ dΩt
-* Ω ~ Ω<sup>h</sup> = U<sub>e=1</sub><sup>n<sub>el</sub></sup> where U<sup>h</sup> is the domain of the finite element problem and subdomains U<sup>e</sup>'s are called finite elements
+* Ω ~ Ω<sup>h</sup> = U<sub>e=1</sub><sup>n<sub>el</sub></sup>Ω<sup>e</sup> where U<sup>h</sup> is the domain of the finite element problem and subdomains Ω<sup>e</sup>'s are called finite elements
+  * n<sub>el</sub> is their total #
+  * h refers to representative size (e.g. the diameter) of the finite elements
+* @dfn finite element mesh = collection of Ω<sup>e</sup>'s
+* Γ ~ Γ<sup>h</sup> = U<sub>b=1</sub><sup>n<sub>eb</sub></sup>Γ<sup>b</sup>
+  * where Γ<sup>b</sup>'s are the edges (2D) or faces (3D) of the domain boundary
+* in FEM, basis functions are not necessarily associated with mesh nodes
+* gives following matrix problem: KU = F
+* the Bubnov-Galerkin method is well suited for elliptic BVPs that are governed by symmetric operators, which explains its popularity and excellent performance in applications to heat conduction and structural mechanics
+
+##2.3 Construction of Finite Element Basis Functions
+
+###2.4.2 Numerical Integration
