@@ -69,3 +69,10 @@
 * ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
 ###2.5.3 Galerkin Formulation of Linear Elastodynamics
 * (Eq. 2.163) ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρ(d<sup>2</sup>y<sup>h</sup>/dt<sup>2</sup>)dΩ + ∫<sub>Ω</sub> ε(w<sup>h</sup>) ⋅ Dε(y<sup>h</sup>)dΩ - ∫<sub>Γ<sub>h</sub></sub> w<sup>h</sup> ⋅ h<sup>h</sup> dΓ - ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρf<sup>h</sup>dΩ = 0
+
+> matrix form of the Galerkin formulation given by Eq. 2.163 becomes MY'' + KY = F
+    * where M = [M<sub>AB</sub><sup>ij</sup>] where M<sub>AB</sub><sup>ij</sup> = ∫<sub>Ω</sub> N<sub>A</sub>ρN<sub>B</sub>dΩδ<sub>ij</sub>
+      * notice the density term in mass matrix M
+
+* one often needs to consider the structural damping effects
+  * therefore, 
