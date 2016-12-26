@@ -30,4 +30,13 @@
       * where μ and λ are the well-known Lame' constants of the linear-elasticity model
 
 ##1.3 Governing Equations of Fluid Mechanics in Moving Domains
-* 
+* the major difference of ALE from the Lagrangian approach, which is typically adapted for structural mechanics, is that the motion of the fluid mechanics problem reference domain does not follow the motion of the fluid itself
+
+#2 Basics of the Finite Element Method for Nonmoving-Domain Problems
+* the equations of interest are nonlinear, time-dependent, and are posed on moving spatial domains
+* in this chapter, basics of FEM, focusing on nonmoving-domain problems
+* Galerkin finite element technique, generally accepted computational methodology in structural mechanics
+* we begin the discussion of the FEM method for steady problems
+
+##2.1 Abstract Variational Formulation for Steady Problems
+* assume existence of the spatial domain Ω ∈ ℝ<sup>n<sub>sd</sub></sup> and its boundary Γ
