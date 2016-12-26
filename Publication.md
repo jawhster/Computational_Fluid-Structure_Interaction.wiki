@@ -62,3 +62,10 @@
 ##2.3 Construction of Finite Element Basis Functions
 
 ###2.4.2 Numerical Integration
+* we briefly recall the basics of multidimensional Gaussian quadrature, which is the most common numerical integration method in finite elements
+* as a rule of thumb, if p is the order of the finite element in a given tensor-product direction, one makes use of p+1 quadrature points in that direction
+  * this choice is based on the requirement that mass and stiffness matrices for constant-Jacobian elements with uniform material properties are integrated exactly
+
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+###2.5.3 Galerkin Formulation of Linear Elastodynamics
+* (Eq. 2.163) ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρ(d<sup>2</sup>y<sup>h</sup>/dt<sup>2</sup>)dΩ + ∫<sub>Ω</sub> ε(w<sup>h</sup>) ⋅ Dε(y<sup>h</sup>)dΩ - ∫<sub>Γ<sub>h</sub></sub> w<sup>h</sup> ⋅ h<sup>h</sup> dΓ - ∫<sub>Ω</sub> w<sup>h</sup> ⋅ ρf<sup>h</sup>dΩ = 0
