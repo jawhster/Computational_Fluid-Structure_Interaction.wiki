@@ -1,4 +1,4 @@
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
 * Why modified mass matrix physically works?
   * Use a Lagrangian approach, which is typically adopted for structural mechanics, because alternative ALE is used when the motion of the fluid mechanics problem reference domain does not follow the motion of the fluid itself. However, in our case, both the fluid and mechanics problem follow the same motion given a small impulse force for sound synthesis
 * 1.2.3 Conservation of Mass
@@ -40,3 +40,13 @@
 
 ##2.1 Abstract Variational Formulation for Steady Problems
 * assume existence of the spatial domain Ω ∈ ℝ<sup>n<sub>sd</sub></sup> and its boundary Γ
+* essential boundary conditions:
+  * u = g on Γ<sub>g</sub>, ∀ u ∈ S,
+  * w = 0 on Γ<sub>g</sub>, ∀ w ∈ V
+* boundary value problem (BVP)
+
+##2.2 FEM Applied to Steady Problems
+* currently, FEM is accepted to be the most general approximation method for a large class of problems that are governed by partial differential equations posed in complex-geometry configurations
+* Ω<sup>e</sup> domain element and Γ<sub>b</sub> boundary
+* my method is applied to spatial domain elements (Ω<sup>e</sup>'s) associated with the boundary (Γ<sub>b</sub>), not just the boundary but the domain, which I believe is correct because Lagrangian conservation of mass m = ∫<sub>Ωt</sub> ρ dΩt
+* Ω ~ Ω<sup>h</sup> = U<sub>e=1</sub><sup>n<sub>el</sub></sup> where U<sup>h</sup> is the domain of the finite element problem and subdomains U<sup>e</sup>'s are called finite elements
