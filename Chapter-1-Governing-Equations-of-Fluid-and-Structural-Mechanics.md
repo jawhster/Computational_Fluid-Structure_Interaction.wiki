@@ -182,8 +182,6 @@
 * obtain point-wise statement of conservation of mass: ρ<sub>0</sub> = ρ<sub>0</sub>(X) = ρJ
   * aka Lagrangian description of mass conservation
 
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
-
 ###1.2.4 Structural Mechanics Formulation in the **Current** Configuration
 * bring 1 term in reference configuration (∫<sub>Ω<sub>0</sub></sub> δE : S dΩ) into current configuration
   * δE = 1/2(F<sup>T</sup>∇<sub>x</sub>w + ∇<sub>x</sub>w<sup>T</sup>F), where ∇<sub>x</sub> = gradient with respect to spatial coordinates of the reference configuration
@@ -202,3 +200,16 @@
   1. displacement: y<sub>i</sub> = g<sub>i</sub> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
   2. velocity: u<sub>i</sub> = dg<sub>i</sub>/dt on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
   3. acceleration: a<sub>i</sub> = d<sup>2</sup>g<sub>i</sub>/dt<sup>2</sup> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
+
+###1.2.5 Structural Mechanics Formulation in the Reference Configuration
+* ...
+
+###1.2.6 Additional Boundary Conditions of Practical Interest
+1. follower pressure load (p. 18-19)
+2. elastic foundation (p. 19)
+
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+
+###1.2.7 Some Constitutive Models
+* ... p. 19-
+* 
