@@ -108,9 +108,35 @@
 * the wave equation of elastodynamics is simply the equilibrium equation of elastostatics with an additional inertial term: σ<sub>ji</sub> + F<sub>i</sub> = ρu<sub>i</sub>'' = ρd<sub>tt</sub>u<sub>i</sub>
 * @dfn viscous = having a thick, sticky consistency between solid and liquid, high viscosity
 * @dfn inviscid = having no or negligible viscosity
+* @dfn integration by parts
+  * ∫u dv = uv - ∫v du
+  * if an integral is too "difficult," applying the method of integration by parts will transform this integral (left-hand side of equation, ∫u dv) into the difference of the product of two functions and a new "easier" integration (right-hand side of equation uv - ∫v du)
 
 * ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
 
 ###1.1.5 Weak Form of the Navier-Stokes Equations
 * weak form of the Navier-Stokes equations: find u ∈ ∫u and p ∈ ∫S<sub>p</sub>, such that ∀ w ∈ V<sub>u</sub> and q ∈ V<sub>p</sub>:
   * Eq. 1.65 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρ (du/dt + u ⋅ ∇u - f) dΩ + ∫<sub>Ω<sub>t</sub></sub> ε(w): σ(u,p) dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ + ∫<sub>Ω<sub>t</sub></sub> q∇ ⋅ u dΩ = 0
+  * this is starting point for finite element formulations of fluid mechanics problem
+
+##1.2 Governing Equations of Structural Mechanics
+* the equations are derived on the basis of 3D continuum modeling
+
+###1.2.1 Kinematics
+* Ω<sub>0</sub> ∈ ℝ<sup>n<sub>sd</sub></sup> be the material domain of a structure in the reference configuration
+* Γ<sub>0</sub> be its boundary
+  * assume reference configuration coincides with configuration of structure taken at t=0
+* X be coordinates of initial or reference configuration
+* y be displacement with respect to the initial configuration
+* x(X,t) = X + y(X,t)
+  * x be coordinates of the current configuration
+* velocity of structure u = dy/dt
+* acceleration of structure a = d<sup>2</sup>y/dt<sup>2</sup>
+* d/dt will denote the total time derivative, or time derivative taken holding the material coordinates X fixed
+* deformation gradient F = dx/dX = I + dy/dX
+* Cauchy-Green deformation tensor C = F<sup>T</sup>F
+* Green-Lagrange strain tensor E = 1/2(C - I)
+* determinant of the deformation gradient = det(F) = J
+* upper case indices (e.g. I, J, K) refer to the **reference** configuration
+* lower case indices (e.g. i, j, k) refer to the **current** configuration
+* the summation convention applies to the 
