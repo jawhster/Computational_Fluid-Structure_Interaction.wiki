@@ -142,8 +142,6 @@
 * C<sub>IJ</sub> = F<sub>iI</sub>F<sub>iJ</sub>
 * E<sub>IJ</sub> = 1/2(C<sub>IJ</sub> - δ<sub>IJ</sub>)
 
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
-
 ###1.2.2 Principle of Virtual Work and Variational Formulation of Structural Mechanics
 * the starting point for the structural mechanics formulation is the **principle of virtual work**
   * δW = δW<sub>int</sub> + δW<sub>ext</sub> = 0
@@ -151,4 +149,42 @@
   * δ denotes their variation with respect to the **virtual displacements** W
 * given the structural displacement y, δW is computed by taking the directional derivative of W as:
   * δW = (d/dε)W(y+εw) |<sub>ε=0</sub>
-* δW<sub>ext</sub> = ∫<sub>Ω<sub>t</sub></sub> w ⋅ p (f-a) dΩ + ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ
+* δW<sub>ext</sub> = ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρ (f-a) dΩ + ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ
+  * δW<sub>ext</sub> includes virtual work done by the inertial and body forces and surface tractions
+  * ρ is the mass density of the structure in the current configuration
+  * w is arbitrary
+  * f is the body force per unit mass
+  * h is the external traction vector applied on the subset (Γ<sub>t</sub>)<sub>h</sub> of the total boundary Γ<sub>t</sub>
+* δW<sub>int</sub> = -∫<sub>Ω<sub>0</sub></sub> δE : S dΩ
+  * virtual work done by internal stresses 
+  * S is the 2nd Piola-Kirchhoff stress tensor, which is symmetric and work conjugate to E
+  * although S **cannot** be measured experimentally, it plays a prominent role in constitutive modeling of materials
+  * δE (aka virtual strain) is the variation of the Green-Lagrange strain tensor
+* variational formulation of the structural mechanics problems: find the structural displacement y ∈ S<sub>y</sub>, such that ∀ w ∈ V<sub>y</sub>
+  * ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρa dΩ + ∫<sub>Ω<sub>0</sub></sub> δE : S dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
+    * S<sub>y</sub> and V<sub>y</sub> are the trial and test functions for the structural mechanics problem
+    * S<sub>y</sub> = {y| y(⋅,t) ∈ (H'(Ω<sub>t</sub>))<sup>n<sub>sd</sub></sup>, y<sub>i</sub> = g<sub>i</sub> on (Γ<sub>t</sub>)<sub>gi</sub>}
+    * V<sub>y</sub> = {w| w(⋅) ∈ (H'(Ω<sub>t</sub>))<sup>n<sub>sd</sub></sup>, w<sub>i</sub> = 0 on (Γ<sub>t</sub>)<sub>gi</sub>}
+    * for each i, (Γ<sub>t</sub>)<sub>gi</sub> and (Γ<sub>t</sub>)<sub>hi</sub> are complementary subsets of the domain boundary Γ<sub>t</sub>
+    * g<sub>i</sub> is a given function
+
+> finite element formulations:
+  * fluid mechanics: ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρ (du/dt + u ⋅ ∇u - f) dΩ + ∫<sub>Ω<sub>t</sub></sub> ε(w): σ(u,p) dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ + ∫<sub>Ω<sub>t</sub></sub> q∇ ⋅ u dΩ = 0
+  * structural mechanics: ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρa dΩ + ∫<sub>Ω<sub>0</sub></sub> δE : S dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
+
+###1.2.3 Conservation of Mass
+* structural mass, m = ∫<sub>Ω<sub>t</sub></sub> ρ dΩ<sub>t</sub>
+* assume structural mass is conserved at all times, therefore dm/dt = 0
+* changing to reference configuration and taking time derivative inside:
+  * dm/dt = d/dt ∫<sub>Ω<sub>t</sub></sub> ρ dΩ<sub>t</sub> = ∫<sub>Ω<sub>0</sub></sub> dρJ/dt  dΩ<sub>0</sub> = 0
+  * can localize the results to any material point in the structure as dρJ/dt = 0
+* at t = 0 the structure is undeformed, meaning J = 1
+* obtain point-wise statement of conservation of mass: ρ<sub>0</sub> = ρ<sub>0</sub>(X) = ρJ
+  * aka Lagrangian description of mass conservation
+
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+
+###1.2.4 Structural Mechanics Formulation in the **Current** Configuration
+* bring 1 term in reference configuration (∫<sub>Ω<sub>0</sub></sub> δE : S dΩ) into current configuration
+  * δE = 1/2(F<sup>T</sup>∇<sub>x</sub>w + ∇<sub>x</sub>w<sup>T</sup>F), where ∇<sub>x</sub> = gradient with respect to spatial coordinates of the reference configuration
+  * δE : S = ∇<sub>x</sub>w : P, where P = FS is the nonsymmetric 1st Piola-Kirchhoff stress tensor
