@@ -188,3 +188,17 @@
 * bring 1 term in reference configuration (∫<sub>Ω<sub>0</sub></sub> δE : S dΩ) into current configuration
   * δE = 1/2(F<sup>T</sup>∇<sub>x</sub>w + ∇<sub>x</sub>w<sup>T</sup>F), where ∇<sub>x</sub> = gradient with respect to spatial coordinates of the reference configuration
   * δE : S = ∇<sub>x</sub>w : P, where P = FS is the nonsymmetric 1st Piola-Kirchhoff stress tensor
+* ∫<sub>Ω<sub>0</sub></sub> ∇<sub>x</sub>w : P dΩ = ... (p. 16) = ∫<sub>Ω<sub>t</sub></sub> ∇w : (J<sup>-1</sup>FSF<sup>T</sup>) dΩ where Cauchy stress tensor σ = J<sup>-1</sup>FSF<sup>T</sup>
+  * the Cauchy stress, unlike the 2nd Piola-Kirchhoff stress, may be measured experimentally
+  * due to symmetry of Cauchy stress tensor, ∫<sub>Ω<sub>t</sub> ∇w : σ dΩ = ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ where ε(w) = 1/2(∇w + ∇w<sup>T</sup>)
+* structural mechanics in current configuration
+  * Eq. 1.99 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρa dΩ + ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
+  * Eq. 1.100 ∫<sub>Ω<sub>t</sub></sub> w ⋅ (ρ(a-f) - ∇ ⋅ σ) dΩ + ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ (σn - h) dΓ = 0
+  * because Eq. 1.100 holds for all w, ρ(a-f) - ∇ ⋅ σ = 0 at every point inside ∫<sub>Ω<sub>t</sub> and σn - h = 0 at every point inside the traction boundary (Γ<sub>t</sub>)<sub>h</sub></sub>
+  1. ρ(a<sub>i</sub>-f<sub>i</sub>) - σ<sub>ij</sub>, i=0 in ∫<sub>Ω<sub>t</sub>,
+  2. y<sub>i</sub> = g<sub>i</sub> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>,
+  3. σ<sub>ij</sub>n<sub>j</sub> = h<sub>i</sub> on (Γ<sub>t</sub>)<sub>h<sub>i</sub></sub></sub>
+* boundary conditions for:
+  1. displacement: y<sub>i</sub> = g<sub>i</sub> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
+  2. velocity: u<sub>i</sub> = dg<sub>i</sub>/dt on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
+  3. acceleration: a<sub>i</sub> = d<sup>2</sup>g<sub>i</sub>/dt<sup>2</sup> on (Γ<sub>t</sub>)<sub>g<sub>i</sub></sub></sub>
