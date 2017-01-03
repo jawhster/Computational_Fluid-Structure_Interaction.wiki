@@ -1,4 +1,4 @@
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
 
 ##1.1 Governing Equations of Fluid Mechanics
 ###1.1.1 Strong Form Navier-Stokes Equation of Incompressible Flows
@@ -106,3 +106,11 @@
   * to model wave propagation in layered media
   * @dfn elastic wave = type of mechanical wave that propagates in elastic or viscoelastic materials
 * the wave equation of elastodynamics is simply the equilibrium equation of elastostatics with an additional inertial term: σ<sub>ji</sub> + F<sub>i</sub> = ρu<sub>i</sub>'' = ρd<sub>tt</sub>u<sub>i</sub>
+* @dfn viscous = having a thick, sticky consistency between solid and liquid, high viscosity
+* @dfn inviscid = having no or negligible viscosity
+
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+
+###1.1.5 Weak Form of the Navier-Stokes Equations
+* weak form of the Navier-Stokes equations: find u ∈ ∫u and p ∈ ∫S<sub>p</sub>, such that ∀ w ∈ V<sub>u</sub> and q ∈ V<sub>p</sub>:
+  * Eq. 1.65 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρ (du/dt + u ⋅ ∇u - f) dΩ + ∫<sub>Ω<sub>t</sub></sub> ε(w): σ(u,p) dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ + ∫<sub>Ω<sub>t</sub></sub> q∇ ⋅ u dΩ = 0
