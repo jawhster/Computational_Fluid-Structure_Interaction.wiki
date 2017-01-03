@@ -112,8 +112,6 @@
   * ∫u dv = uv - ∫v du
   * if an integral is too "difficult," applying the method of integration by parts will transform this integral (left-hand side of equation, ∫u dv) into the difference of the product of two functions and a new "easier" integration (right-hand side of equation uv - ∫v du)
 
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
-
 ###1.1.5 Weak Form of the Navier-Stokes Equations
 * weak form of the Navier-Stokes equations: find u ∈ ∫u and p ∈ ∫S<sub>p</sub>, such that ∀ w ∈ V<sub>u</sub> and q ∈ V<sub>p</sub>:
   * Eq. 1.65 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρ (du/dt + u ⋅ ∇u - f) dΩ + ∫<sub>Ω<sub>t</sub></sub> ε(w): σ(u,p) dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ + ∫<sub>Ω<sub>t</sub></sub> q∇ ⋅ u dΩ = 0
@@ -139,4 +137,18 @@
 * determinant of the deformation gradient = det(F) = J
 * upper case indices (e.g. I, J, K) refer to the **reference** configuration
 * lower case indices (e.g. i, j, k) refer to the **current** configuration
-* the summation convention applies to the 
+* the summation convention applies to the upper- and lower-case indices separately, and all indices take on the values 1, ..., n<sub>sd</sub>
+* F<sub>iI</sub> = dx<sub>i</sub>/dX<sub>i</sub> = δ<sub>iI</sub> + dy<sub>i</sub>/dX<sub>I</sub>
+* C<sub>IJ</sub> = F<sub>iI</sub>F<sub>iJ</sub>
+* E<sub>IJ</sub> = 1/2(C<sub>IJ</sub> - δ<sub>IJ</sub>)
+
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+
+###1.2.2 Principle of Virtual Work and Variational Formulation of Structural Mechanics
+* the starting point for the structural mechanics formulation is the **principle of virtual work**
+  * δW = δW<sub>int</sub> + δW<sub>ext</sub> = 0
+  * where W, W<sub>int</sub>, W<sub>ext</sub> are total, internal, and external work
+  * δ denotes their variation with respect to the **virtual displacements** W
+* given the structural displacement y, δW is computed by taking the directional derivative of W as:
+  * δW = (d/dε)W(y+εw) |<sub>ε=0</sub>
+* δW<sub>ext</sub> = ∫<sub>Ω<sub>t</sub></sub> w ⋅ p (f-a) dΩ + ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ
