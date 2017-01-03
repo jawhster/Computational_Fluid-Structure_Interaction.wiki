@@ -99,3 +99,10 @@
 ###External boundaries
 * computing the flow over an object placed in a free stream
 * at the later boundaries **zero normal velocity** and **zero tangential traction** are prescribed u ⋅ n = 0, t<sub>1</sub> ⋅ σn = 0, t<sub>2</sub> ⋅ σn = 0
+
+####Wikipedia
+* @dfn elastostatics = study of linear elasticity under the conditions of equilibrium, in which all forces on the elastic body sum to zero, and the displacements are not a function of time
+* @dfn elastodynamics = study of elastic waves and involves linear elasticity with variation in time
+  * to model wave propagation in layered media
+  * @dfn elastic wave = type of mechanical wave that propagates in elastic or viscoelastic materials
+* the wave equation of elastodynamics is simply the equilibrium equation of elastostatics with an additional inertial term: σ<sub>ji</sub> + F<sub>i</sub> = ρu<sub>i</sub>'' = ρd<sub>tt</sub>u<sub>i</sub>
