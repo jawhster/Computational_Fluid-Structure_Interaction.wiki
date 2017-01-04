@@ -1,8 +1,10 @@
 #2 Basics of the Finite Element Method for Nonmoving-Domain Problems
 * the equations of interest are nonlinear, time-dependent, and are posed on moving spatial domains
 * in this chapter, basics of FEM, focusing on nonmoving-domain problems
-* Galerkin finite element technique, generally accepted computational methodology in structural mechanics
-* we begin the discussion of the FEM method for steady problems
+* begin with the Galerkin finite element technique, generally accepted computational methodology in structural mechanics
+* in the case of fluids, Galerkin's methods suffer a series of shortcomings, which are addressed by means of stabilized and multiscale finite element methods
+  * briefly present these methods for 1) the linear advection-diffusion equation and 2) the Navier-Stokes equations of incompressible flows
+* we begin the discussion of the FEM method for steady problems (aka not time-dependent behavior)
 
 ##2.1 Abstract Variational Formulation for Steady Problems
 * assume existence of the spatial domain Ω ∈ ℝ<sup>n<sub>sd</sub></sup> and its boundary Γ
