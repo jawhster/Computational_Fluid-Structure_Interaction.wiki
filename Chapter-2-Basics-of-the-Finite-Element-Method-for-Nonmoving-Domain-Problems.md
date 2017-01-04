@@ -9,12 +9,18 @@
 ##2.1 Abstract Variational Formulation for Steady Problems
 * assume existence of the spatial domain Ω ∈ ℝ<sup>n<sub>sd</sub></sup> and its boundary Γ
 * essential boundary conditions:
-  * u = g on Γ<sub>g</sub>, ∀ u ∈ S,
-  * w = 0 on Γ<sub>g</sub>, ∀ w ∈ V
+  * Eq. 2.1 u = g on Γ<sub>g</sub>, ∀ u ∈ S,
+  * Eq. 2.2 w = 0 on Γ<sub>g</sub>, ∀ w ∈ V
+  * where g is a given function
 * boundary value problem (BVP)
+* in the case of stead problems, Ω and Γ are fixed in space
+  * Γ subdivided into two complementary subsets Γ<sub>g</sub> and Γ<sub>h</sub>, essential and natural parts of Γ
+* Eq. 2.3 an abstract weak or variational formulation of the boundary value problems (BVP) reads: find u ∈ S, such that ∀ w ∈ V: B(w,u) - F(w) = 0
+* Eq. 2.3 with the definition of function sets S and V and boundary conditions 2.1 and 2.2, constitute the weak, or variational, statement of the **continuous** BVP
 
 ##2.2 FEM Applied to Steady Problems
 * currently, FEM is accepted to be the most general approximation method for a large class of problems that are governed by partial differential equations posed in complex-geometry configurations
+* FEM is a collection of procedures to generate approximate solutions to BVPs stated in a weak form as per Eq. 2.3
 * Ω<sup>e</sup> domain element and Γ<sub>b</sub> boundary
 * my method is applied to spatial domain elements (Ω<sup>e</sup>'s) associated with the boundary (Γ<sub>b</sub>), not just the boundary but the domain, which I believe is correct because Lagrangian conservation of mass m = ∫<sub>Ωt</sub> ρ dΩt
 * Ω ~ Ω<sup>h</sup> = U<sub>e=1</sub><sup>n<sub>el</sub></sup>Ω<sup>e</sup> where U<sup>h</sup> is the domain of the finite element problem and subdomains Ω<sup>e</sup>'s are called finite elements
@@ -26,6 +32,7 @@
 * in FEM, basis functions are not necessarily associated with mesh nodes
 * gives following matrix problem: KU = F
 * the Bubnov-Galerkin method is well suited for elliptic BVPs that are governed by symmetric operators, which explains its popularity and excellent performance in applications to heat conduction and structural mechanics
+* first construct the finite element basis functions for S<sup>h</sup>, N<sub>A</sub>(x), A ∈ n<sup>s</sup>
 
 ##2.3 Construction of Finite Element Basis Functions
 
