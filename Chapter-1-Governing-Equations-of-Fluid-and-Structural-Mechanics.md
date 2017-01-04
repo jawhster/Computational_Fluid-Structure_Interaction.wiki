@@ -259,5 +259,9 @@
 * equations of linear elastostatics are obtained by omitting the inertial term
   * Ω instead of Ω<sub>0</sub> or Ω<sub>t</sub> now because the reference and current configurations coincide
 
+###1.2.9 Thin Structures: Shell, Membrane, and Cable Models (p. 25-)
+* ...
+
 ##1.3 Governing Equations of Fluid Mechanics in Moving Domains
 * the major difference of ALE from the Lagrangian approach, which is typically adapted for structural mechanics, is that the motion of the fluid mechanics problem reference domain does not follow the motion of the fluid itself
+* ALE = arbitrary Lagrangian-Eulerian
