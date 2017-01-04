@@ -1,3 +1,5 @@
+* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
+
 #2 Basics of the Finite Element Method for Nonmoving-Domain Problems
 * the equations of interest are nonlinear, time-dependent, and are posed on moving spatial domains
 * in this chapter, basics of FEM, focusing on nonmoving-domain problems
@@ -32,7 +34,11 @@
 * in FEM, basis functions are not necessarily associated with mesh nodes
 * gives following matrix problem: KU = F
 * the Bubnov-Galerkin method is well suited for elliptic BVPs that are governed by symmetric operators, which explains its popularity and excellent performance in applications to heat conduction and structural mechanics
-* first construct the finite element basis functions for S<sup>h</sup>, N<sub>A</sub>(x), A ∈ n<sup>s</sup>
+* first construct the finite element basis functions for S<sup>h</sup>, N<sub>A</sub>(x), A ∈ η<sup>s</sup>, where η<sup>s</sup> is the index set
+  * in most cases, N<sub>A</sub>(x) is associated to its unique mesh node A
+* given the basis functions, any finite element function u<sup>h</sup> ∈ S<sup>h</sup> may be represented as:
+  * Eq. 2.6 u<sup>h</sup> = v<sup>h</sup> + g<sup>h</sup>
+    * where Eq. 2.7 v<sup>h</sup> = Σ<sub>A ∈ (η<sup>s</sup>-η<sup>s</sup><sub>g</sub>)</sub> u<sub>A</sub>N<sub>A</sub>(x)
 
 ##2.3 Construction of Finite Element Basis Functions
 
