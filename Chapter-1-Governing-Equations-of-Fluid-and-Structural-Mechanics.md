@@ -190,7 +190,7 @@
   * the Cauchy stress, unlike the 2nd Piola-Kirchhoff stress, may be measured experimentally
   * due to symmetry of Cauchy stress tensor, ∫<sub>Ω<sub>t</sub> ∇w : σ dΩ = ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ where ε(w) = 1/2(∇w + ∇w<sup>T</sup>)
 * structural mechanics in current configuration
-  * Eq. 1.99 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρa dΩ + ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
+  * Eq. 1.99 ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρa dΩ + ∫<sub>Ω<sub>t</sub></sub> ε(w) : σ dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
   * Eq. 1.100 ∫<sub>Ω<sub>t</sub></sub> w ⋅ (ρ(a-f) - ∇ ⋅ σ) dΩ + ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ (σn - h) dΓ = 0
   * because Eq. 1.100 holds for all w, ρ(a-f) - ∇ ⋅ σ = 0 at every point inside ∫<sub>Ω<sub>t</sub> and σn - h = 0 at every point inside the traction boundary (Γ<sub>t</sub>)<sub>h</sub></sub>
   1. ρ(a<sub>i</sub>-f<sub>i</sub>) - σ<sub>ij</sub>, i=0 in ∫<sub>Ω<sub>t</sub>,
@@ -224,4 +224,6 @@
   * where y small displacement perturbation
 * ... p.22-
 * virtual-work equations are linearized around the stress-free undisplaced configuration (ybar=0, Fbar = I, Ebar = 0, Sbar = 0)
-  * linear elastodynamics Eq. 1.156 ∫<sub>Ω</sub> w ⋅ ρa + ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
+  * linear elastodynamics Eq. 1.156 ∫<sub>Ω</sub> w ⋅ ρa + ∫<sub>Ω</sub> ε(w) : Cε(y) dΩ - ∫<sub>Ω</sub> w ⋅ ρf dΩ - ∫<sub>Γ<sub>h</sub></sub> w ⋅ h dΓ = 0
+* equations of linear elastostatics are obtained by omitting the inertial term
+  * Ω instead of Ω<sub>0</sub> or Ω<sub>t</sub> now because the reference and current configurations coincide
