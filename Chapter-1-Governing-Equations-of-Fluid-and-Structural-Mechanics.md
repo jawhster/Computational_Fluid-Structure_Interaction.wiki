@@ -212,4 +212,16 @@
 
 ###1.2.7 Some Constitutive Models
 * ... p. 19-
-* 
+* C(E) = ∂<sup>2</sup>φ(E)/∂E∂E where different forms of φ(E) lead to different constitutive relationships between stress and strain of material anisotropy (e.g. composite materials)
+  * constitutive tensor C may be designed to represent various types of material anisotropy (e.g. composite materials)
+  * simplest case is isotropic material C<sub>IJKL</sub> = (K - 2/3*μ)δ<sub>IJ</sub>δ<sub>KL</sub> + μ(δ<sub>IK</sub>δ<sub>JL</sub> + δ<sub>IL</sub>δ<sub>JK</sub>) where K and μ are the material bulk and Shear moduli related to the material Young's modulus, E, and Poisson's ratio, v
+
+###1.2.8 Linearization of the Structural Mechanics Equations: Tangent Stiffness and Equations of Linear Elasticity
+* linearization also gives rise to the equation of linear elastodynamics, which are often uses in structural modeling
+* to arrive at this, we "perturb" the structure around its deformed state and **only keep** the terms that are **linear** in the displacement perturbation
+  * δW(w,ybar) + (d/dε)δW(w,ybar + εy) |<sub>ε=0=0</sub> (Eq. 1.144)
+  * where ybar structural displacement that defines its deformed state
+  * where y small displacement perturbation
+* ... p.22-
+* virtual-work equations are linearized around the stress-free undisplaced configuration (ybar=0, Fbar = I, Ebar = 0, Sbar = 0)
+  * linear elastodynamics Eq. 1.156 ∫<sub>Ω</sub> w ⋅ ρa + ∫<sub>Ω<sub>t</sub> ε(w) : σ dΩ - ∫<sub>Ω<sub>t</sub></sub> w ⋅ ρf dΩ - ∫<sub>(Γ<sub>t</sub>)<sub>h</sub></sub> w ⋅ h dΓ = 0
