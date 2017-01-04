@@ -1,37 +1,3 @@
-* ℝ4, α, θ, ⋅, ∈, Δ, ρ, φ, ψ, ⊂, ∂, ∇, λ, η, Σ, β, ∫, σ, Γ (gamma), γ (gamma), Ω, ⊗, τ, μ, ε, δ, ∀
-* Why modified mass matrix physically works?
-  * Use a Lagrangian approach, which is typically adopted for structural mechanics, because alternative ALE is used when the motion of the fluid mechanics problem reference domain does not follow the motion of the fluid itself. However, in our case, both the fluid and mechanics problem follow the same motion given a small impulse force for sound synthesis
-* 1.2.3 Conservation of Mass
-  * Structural density ρ
-  * To derive the dependence of the structural density on the structural displacement, we first define the structured mass m as m = ∫<sub>Ωt</sub> ρ dΩt (this allows us to add additional mass proportional to the density?)
-  * Assume that the structural mass is conserved at all times dm/dt = 0 (this allows us to keep the same mass for the duration of the sound simulation?)
-  * dm/dt = d/dt ∫<sub>Ωt</sub> ρ dΩt = ∫<sub>Ω0</sub> (dρJ/dt) dΩ0 = 0
-  * because Ω0 is arbitrary, we can localize the results to any **material point** in the structure as (dρJ/dt)=0
-    * this means that product ρJ is only a function of the material point, ρJ = ρJ(X)
-  * at t=0 the structure is undeformed, meaning J=1
-    * so ρ<sub>0</sub> = ρ<sub>0</sub>(X) to be the structural mass density in the undeformed configuration, we obtain the following point-wise statement of the conservation of mass ρ<sub>0</sub> = ρJ
-    * ρ<sub>0</sub> is considered to be known, then structural displacement field J may be used to obtain the density at a material point in the current configuration
-    * this relationship ρ<sub>0</sub> = ρJ is known as the Lagrangian description of mass conservation
-
-###1.2.6 Additional Boundary Conditions of Practical Interest
-1. follower pressure load
-  * structural deformation is driven by the external applied pressure load on (Γ<sub>t</sub>)<sub>h</sub>
-2. elastic foundation
-  * structure is assumed to be supported by an elastic-foundation
-* @? elastic-energy density?
-* this choice of the elastic-energy density leads to a linear relationship between the Green-Lagrange strain and the second Piola-Kirchhoff stress S(E) = CE
-  * model is only physically valid in the small-strain regime as many materials deviate from a **linear** stress-strain relationship, even for very modest strain levels
-* constitutive tensor C may be designed to represent various types of material anisotropy (e.g. composite materials)
-  * simplest case is the isotropic material
-  * Young's modulus E and Poisson's ratio v
-    * κ = λ + (2/3)μ
-    * μ = E/2(1+v)
-    * λ = vE / (1+v)(1-2v)
-      * where μ and λ are the well-known Lame' constants of the linear-elasticity model
-
-##1.3 Governing Equations of Fluid Mechanics in Moving Domains
-* the major difference of ALE from the Lagrangian approach, which is typically adapted for structural mechanics, is that the motion of the fluid mechanics problem reference domain does not follow the motion of the fluid itself
-
 #2 Basics of the Finite Element Method for Nonmoving-Domain Problems
 * the equations of interest are nonlinear, time-dependent, and are posed on moving spatial domains
 * in this chapter, basics of FEM, focusing on nonmoving-domain problems
